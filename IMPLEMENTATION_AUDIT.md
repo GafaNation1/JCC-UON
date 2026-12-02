@@ -48,3 +48,12 @@ The design can display image media without distortion, but this static-only chan
 ### Production release (2026-12-03)
 
 The user then requested publication. Commit `4c32d5f` (`Redesign public events and feedback pages`) was pushed to `main` in `GafaNation1/JCC-UON`. The existing Netlify site at [uonjcc.netlify.app](https://uonjcc.netlify.app/) now serves both redesigned public routes: `/events` and `/feedback` returned HTTP 200 with the new page content, and `/css/events-page.css` returned HTTP 200 with the restored responsive media rules. This confirms the production pages are live. No custom-domain setup, backend integration, or admin-page changes were made.
+
+
+### Campus selector and page-length refinement (2026-12-03)
+
+Updated the identified event-feedback campus selector to the eight names supplied by the user: Main Campus Christian Union, Chiromo Campus Christian Union, Parklands Christian Union, Lower Kabete Christian Union, Upper Kabete Campus Christian Union, Kenya Science Campus Christian Union, Medical School Christian Union, and Kikuyu Campus Christian Union. Replaced the tightly packed rating row with larger, descriptively labeled 1–5 tiles and keyboard-visible focus/selection states.
+
+Shortened Events by removing the empty media placeholder and newsletter promo, removing the decorative themes panel, and putting the seven unverified legacy listings inside a closed-by-default expandable archive. Replaced the oversized Events-only gallery/footer with a concise contact/navigation footer. At 390 px, the page's rendered document height decreased from about 2,649 px before to 1,461 px after these refinements; confirmed upcoming event status remains visible.
+
+Local browser checks passed at 320, 360, 375, 390, 430, 768, and 1365 px with no horizontal overflow or page errors. The archive opens/closes and retains all seven legacy entries; all eight campus choices are present; the rating control selects correctly; validation remains truthful and no submission requests are made. `git diff --check` passed. Backend and admin remain unchanged.
