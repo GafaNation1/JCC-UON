@@ -11,3 +11,35 @@ Admin preview checks: direct `/admin/` returned HTTP 200 on local static serving
 ### Revised status
 
 Stage 1 audit is complete. Stage 2 public pages are complete locally, but public form submission remains disconnected. A reference-led admin **UI preview** is complete locally. Secure authentication, database persistence, protected pages, CRUD, newsletter sending, custom-domain validation, end-to-end security tests, and deployment remain unimplemented. These require an explicitly approved backend/auth/hosting approach; Supabase setup is stopped.
+
+
+## Events, Feedback, and public navigation redesign (2026-12-03)
+
+### Live-site inspection
+
+Inspected the deployed [homepage](https://uonjcc.netlify.app/), [Events](https://uonjcc.netlify.app/events), [Feedback](https://uonjcc.netlify.app/feedback), [Resources](https://uonjcc.netlify.app/resources), [Newsletter](https://uonjcc.netlify.app/newsletter), and [admin preview](https://uonjcc.netlify.app/admin/). Rendered Events and Feedback at desktop and mobile sizes before changing the repository. At 390 px, the original Events page was about 7,200 px tall and the Feedback page about 2,450 px tall; no horizontal overflow was observed at 320, 360, 375, 390, or 430 px.
+
+The previous Events design used legacy Bootstrap donation cards with a narrow date rail, faux progress bars, fixed-height image crops (`object-fit: cover`, 220 px desktop / 190 px mobile), and several placeholder `href="#"` actions. The cards did not accommodate portrait event posters safely. Two archived 2026 entries also displayed weekdays inconsistent with their printed dates (15 March 2026 was Sunday, not Friday; 22 March was Sunday, not Saturday). The page also promoted an unverified embedded video. No future event dates were available from the static site.
+
+The previous Feedback page used a full-width cropped-photo hero and two generic equal-width form boxes; the longer event-feedback form visually competed equally with the shorter suggestion form. Its disconnected state was stated truthfully, but form markup declared Netlify Forms despite the absence of a working form connection. The live navigation was inconsistent: the newer Feedback/Newsletter pages had extra top-level Newsletter navigation, while other pages exposed the old Resources label.
+
+The local repository remains a static HTML/CSS/JavaScript site. No tracked Netlify, Supabase, email-provider, environment, or serverless-function configuration was found. The public feedback/newsletter forms have no verified storage or delivery service. The live `/admin/` page itself states that login and role enforcement are absent and that no persistent storage is connected. No backend was configured or modified for this redesign.
+
+### Scope and changes
+
+- Rebuilt the Events page with a JCC-specific editorial hero, an explicit empty state for upcoming dates, a compact archive of the existing site entries, and a separate truthful media-highlights empty state. Archived items are labeled as legacy content with occurrence/details not independently verified; wrong weekday labels, unsupported counts, fake detail buttons, and the unverified video teaser were removed. All archive media now scales with its intrinsic aspect ratio and uses `object-fit: contain`, so portrait posters will not be cropped by the public-page styling.
+- Redesigned Feedback around two distinct routes. Event feedback requires name, email, campus, event name, rating, and comments. General suggestions allow anonymous use and explain that anonymous feedback cannot receive individual follow-up. Validation is available, but the status explicitly says nothing is sent or saved; no simulated success, Netlify form attributes, or backend request was added.
+- Standardized existing public main-navigation bars to Home, About JCC, Campuses, Explore JCC (Events, Leadership, Resources, News), Feedback, and Contact. Added a footer Feedback link where one was absent. Resources remains the name of its actual page.
+- Left administrator functionality, authentication, data sources, newsletter delivery, and production configuration unchanged and non-operational. The admin preview remains unprotected and must not be used with real data.
+
+### Outstanding limits
+
+The design can display image media without distortion, but this static-only change does not add administrator uploads, video storage, event CRUD, feedback persistence, email delivery, authentication, or admin-to-public synchronization. Those remain blocked pending an explicitly authorized backend. No production deployment or Git push was performed.
+
+
+### Final local validation (2026-12-03)
+
+- Repaired the Events page stylesheet after the first post-change responsive run revealed that the file had been overwritten, causing image intrinsic widths to overflow. The full Events stylesheet is restored; event images now size within their grid cards and use `object-fit: contain` without forced cropping.
+- Re-ran the local Playwright checks at 320, 360, 375, 390, 430, 768, and 1365 px. Both Events and Feedback document widths matched the viewport at every tested size; all routes returned HTTP 200 with no page errors. Loaded media retained its expected proportions in the rendered checks.
+- Verified public navigation labels across all 18 root HTML pages that contain a navigation bar. Explore JCC child links navigated independently at 320 px and desktop width. Feedback forms retain required-field validation and disclose that submissions are not connected; the test observed no POST requests, Netlify form attributes, or success messages.
+- `git diff --check` passed. The redesign remains local and uncommitted; no push, production deployment, backend setup, or admin changes were made.

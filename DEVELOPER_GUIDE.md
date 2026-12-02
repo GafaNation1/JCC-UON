@@ -30,3 +30,10 @@ The user explicitly stopped the Supabase setup attempt. No JCC Supabase project 
 Local Chromium checks exercised the public pages at 1365px/390px and the admin preview at desktop and small-screen widths. Checks cover horizontal overflow, JavaScript page errors, admin hash-based navigation, mobile sidebar interaction, required form behavior, anonymous suggestion UI, and truthful disconnected-form messaging. These are frontend-only checks; no database writes, authentication, email delivery, or production deployment have been tested.
 
 Run `git diff --check` before committing. Preserve existing content, JCC colors, fonts, and public navigation. Never commit service keys or private email API keys.
+
+
+## Events and Feedback redesign status (2026-12-03)
+
+The Events page is an editorial, static presentation. Upcoming events remain empty until confirmed dates can be published. Older site entries are visibly marked as unverified archive content. Event images retain intrinsic aspect ratios; no poster uploader or video media backend is configured. The Feedback page has two distinct flows, client-side field validation, and an explicit message that submissions are not transmitted or saved. No fake success response or Netlify Forms integration is configured.
+
+All existing public root-page navigation bars now use Explore JCC for Events, Leadership, Resources, and News, with Feedback as a separate top-level item. Footer feedback links were added where missing. The admin preview remains a static, unprotected UI and is not connected to events, feedback, newsletter, or other public content. No deployment or push was performed.

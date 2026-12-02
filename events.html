@@ -128,7 +128,7 @@
       data-wow-delay="0.1s"
     >
       <div class="nav-bar">
-        <nav
+        <nav aria-label="Main navigation"
           class="navbar navbar-expand-lg bg-primary navbar-dark px-4 py-lg-0"
         >
           <h4 class="d-lg-none m-0">Menu</h4>
@@ -141,26 +141,7 @@
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav me-auto">
-              <a href="index.html" class="nav-item nav-link">Home</a>
-              <a href="about.html" class="nav-item nav-link">About JCC</a>
-              <a href="campuses.html" class="nav-item nav-link">Campuses</a>
-              <div class="nav-item dropdown">
-                <a
-                  href="#"
-                  class="nav-link dropdown-toggle"
-                  data-bs-toggle="dropdown"
-                  >Resources</a
-                >
-                <div class="dropdown-menu bg-light m-0">
-                  <a href="events.html" class="dropdown-item">Events</a>
-                  <a href="leadership.html" class="dropdown-item">Leadership</a>
-                  <a href="resources.html" class="dropdown-item">Resources</a>
-                  <a href="news.html" class="dropdown-item">News</a>
-                </div>
-              </div>
-              <a href="contact.html" class="nav-item nav-link">Contact</a>
-            </div>
+            <div class="navbar-nav me-auto"><a href="index.html" class="nav-item nav-link">Home</a><a href="about.html" class="nav-item nav-link">About JCC</a><a href="campuses.html" class="nav-item nav-link">Campuses</a><div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Explore JCC</a><div class="dropdown-menu bg-light m-0"><a href="events.html" class="dropdown-item active" aria-current="page">Events</a><a href="leadership.html" class="dropdown-item">Leadership</a><a href="resources.html" class="dropdown-item">Resources</a><a href="news.html" class="dropdown-item">News</a></div></div><a href="feedback.html" class="nav-item nav-link">Feedback</a><a href="contact.html" class="nav-item nav-link">Contact</a></div>
             <div class="d-none d-lg-flex ms-auto">
               <a class="btn btn-square btn-dark ms-2" href=""
                 ><i class="fab fa-twitter"></i
@@ -178,470 +159,114 @@
     </div>
     <!-- Navbar End -->
 
-    <!-- Page Header Start -->
-    <div
-      class="container-fluid page-header py-5 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
-      <div class="container text-center py-4">
-        <h1 class="display-3 animated slideInDown">Events</h1>
-        <nav aria-label="breadcrumb animated slideInDown">
-          <ol class="breadcrumb justify-content-center mb-0">
-            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-            <li class="breadcrumb-item active" aria-current="page">Events</li>
-          </ol>
-        </nav>
+<main class="events-main">
+  <section class="events-hero">
+    <div class="container events-hero__layout">
+      <div class="events-hero__copy">
+        <p class="events-eyebrow">One fellowship. Many campuses.</p>
+        <h1>Gather, grow, and serve together.</h1>
+        <p class="events-hero__intro">Explore the shared life of University of Nairobi Christian Unions through worship, fellowship, leadership, and service.</p>
+        <div class="events-hero__actions">
+          <a class="events-button events-button--gold" href="#upcoming-events">Upcoming dates</a>
+          <a class="events-button events-button--outline" href="#past-events">Browse the archive</a>
+        </div>
+      </div>
+      <div class="events-hero__side" aria-label="JCC event themes">
+        <p class="events-hero__side-label">Across our campuses</p>
+        <div class="events-pillar"><span aria-hidden="true">01</span><strong>Worship</strong><small>Gather around a shared faith</small></div>
+        <div class="events-pillar"><span aria-hidden="true">02</span><strong>Fellowship</strong><small>Build community across CUs</small></div>
+        <div class="events-pillar"><span aria-hidden="true">03</span><strong>Service</strong><small>Put faith into action</small></div>
+        <span class="events-hero__orbit" aria-hidden="true"></span>
       </div>
     </div>
-    <!-- Page Header End -->
+  </section>
 
-    <!-- Video Start -->
-    <div
-      class="container-fluid bg-primary mb-5 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
-      <div class="container">
-        <div class="row g-0">
-          <div class="col-lg-11">
-            <div class="h-100 py-5 d-flex align-items-center">
-              <button
-                type="button"
-                class="btn-play"
-                data-bs-toggle="modal"
-                data-src="https://www.youtube.com/embed/DWRcNpR6Kdc"
-                data-bs-target="#videoModal"
-              >
-                <span></span>
-              </button>
-              <h3 class="ms-5 mb-0">
-                Join Us for Fellowship, Worship, and Growth Across All
-                University of Nairobi Campuses
-              </h3>
-            </div>
-          </div>
-          <div class="d-none d-lg-block col-lg-1">
-            <div
-              class="h-100 w-100 bg-secondary d-flex align-items-center justify-content-center"
-            >
-              <span class="text-white" style="transform: rotate(-90deg)"
-                >Scroll Down</span
-              >
-            </div>
-          </div>
+  <section class="events-upcoming" id="upcoming-events" aria-labelledby="upcoming-heading">
+    <div class="container events-upcoming__layout">
+      <div class="events-upcoming__intro">
+        <p class="events-eyebrow events-eyebrow--blue">The next gathering</p>
+        <h2 id="upcoming-heading">Upcoming events</h2>
+        <p>Only confirmed future dates belong here. We’ll add the next gathering when JCC publishes its details.</p>
+      </div>
+      <div class="events-empty-state" role="status">
+        <span class="events-empty-state__icon" aria-hidden="true"><i class="bi bi-calendar-event"></i></span>
+        <div>
+          <p class="events-empty-state__label">No confirmed dates listed</p>
+          <h3>There’s no upcoming event to announce just yet.</h3>
+          <p>Check back for a published JCC date, or ask your campus Christian Union about its local schedule.</p>
+          <a href="contact.html">Contact JCC <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
-    <!-- Video End -->
+  </section>
 
-    <!-- Video Modal Start -->
-    <div
-      class="modal fade"
-      id="videoModal"
-      tabindex="-1"
-      aria-labelledby="exampleModalLabel"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog">
-        <div class="modal-content rounded-0">
-          <div class="modal-header">
-            <h5 class="modal-title" id="exampleModalLabel">JCC Events Video</h5>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="modal"
-              aria-label="Close"
-            ></button>
-          </div>
-          <div class="modal-body">
-            <!-- 16:9 aspect ratio -->
-            <div class="ratio ratio-16x9">
-              <iframe
-                class="embed-responsive-item"
-                src=""
-                id="video"
-                allowfullscreen
-                allowscriptaccess="always"
-                allow="autoplay"
-              ></iframe>
-            </div>
-          </div>
-        </div>
+  <section class="events-archive" id="past-events" aria-labelledby="archive-heading">
+    <div class="container">
+      <header class="events-section-heading">
+        <p class="events-eyebrow events-eyebrow--blue">From the archive</p>
+        <h2 id="archive-heading">Gatherings and campus stories</h2>
+        <p>Earlier event listings and highlights already present on this site are retained below for reference.</p>
+      </header>
+      <p class="events-archive-note" role="note"><strong>Archive note:</strong> The items below are legacy website content. Their occurrence and historical details have not been independently verified. Dates are shown only at month-and-year level; none is presented as an upcoming event.</p>
+
+      <div class="events-story-grid">
+        <article class="event-story">
+          <figure class="event-story__media"><img src="img/JCC.jpeg" alt="People gathered at a campus Christian fellowship" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Event photograph</figcaption></figure>
+          <div class="event-story__content"><p class="event-story__meta">Previously listed · March 2026 <span>Upper Kabete Campus</span></p><h3>Carol Sunday</h3><p>A Carol Sunday service was previously listed for Upper Kabete Campus, with festive music and a message of hope.</p></div>
+        </article>
+
+        <article class="event-story">
+          <figure class="event-story__media"><img src="img/campus service.webp" alt="Students gathered during a campus fellowship" width="500" height="350" loading="lazy" decoding="async"><figcaption>Event photograph</figcaption></figure>
+          <div class="event-story__content"><p class="event-story__meta">Previously listed · March 2026 <span>Chiromo Campus</span></p><h3>Leadership Training Workshop</h3><p>A leadership training workshop was previously listed, focused on practical skills for campus ministry and discipleship.</p></div>
+        </article>
+
+        <article class="event-story">
+          <figure class="event-story__media"><img src="img/campus service 3.webp" alt="Campus fellowship participants gathered together" width="500" height="350" loading="lazy" decoding="async"><figcaption>Event photograph</figcaption></figure>
+          <div class="event-story__content"><p class="event-story__meta">Previously listed · April 2026 <span>All campuses</span></p><h3>Easter Joint Service</h3><p>An Easter joint service was previously listed for University of Nairobi Christian Unions.</p></div>
+        </article>
+
+        <article class="event-story">
+          <figure class="event-story__media"><img src="img/campus service 2.webp" alt="Students taking part in a campus gathering" width="500" height="350" loading="lazy" decoding="async"><figcaption>Event photograph</figcaption></figure>
+          <div class="event-story__content"><p class="event-story__meta">Previously listed · April 2026 <span>Kenya Science Campus</span></p><h3>Campus Outreach Day</h3><p>A campus outreach day was previously listed, sharing the message of Christ with fellow students.</p></div>
+        </article>
+
+        <article class="event-story event-story--compact">
+          <figure class="event-story__media"><img src="img/jcc worship and prayer.jpg" alt="A person leading prayer at a gathering" width="800" height="800" loading="lazy" decoding="async"><figcaption>Event photograph</figcaption></figure>
+          <div class="event-story__content"><p class="event-story__meta">Previously listed · January 2026 <span>Main Campus</span></p><h3>New Year Prayer Night</h3><p>A prayer gathering was previously listed for the start of the academic year.</p></div>
+        </article>
+
+        <article class="event-story event-story--compact">
+          <figure class="event-story__media"><img src="img/ruth.webp" alt="A campus community member outdoors" width="550" height="650" loading="lazy" decoding="async"><figcaption>Event photograph</figcaption></figure>
+          <div class="event-story__content"><p class="event-story__meta">Previously listed · September 2025 <span>All campuses</span></p><h3>Welcome Week Fellowship</h3><p>A welcome-week fellowship was previously listed for students joining campus Christian Union communities.</p></div>
+        </article>
+
+        <article class="event-story event-story--compact">
+          <figure class="event-story__media"><img src="img/jcc pc.webp" alt="A speaker at a campus Christian gathering" width="550" height="650" loading="lazy" decoding="async"><figcaption>Event photograph</figcaption></figure>
+          <div class="event-story__content"><p class="event-story__meta">Previously listed · December 2025 <span>Main Campus</span></p><h3>Christmas Joint Service</h3><p>A Christmas joint service was previously listed with carols, worship, and fellowship.</p></div>
+        </article>
       </div>
     </div>
-    <!-- Video Modal End -->
+  </section>
 
-    <!-- Upcoming Events Start -->
-    <div class="container-fluid py-5">
-      <div class="container">
-        <div
-          class="text-center mx-auto wow fadeIn"
-          data-wow-delay="0.1s"
-          style="max-width: 560px"
-        >
-          <p class="section-title bg-white text-center text-primary px-3">
-            Upcoming Events
-          </p>
-          <h1 class="display-6 mb-2">Find Your Next JCC Gathering</h1>
-          <p class="text-muted mb-4">
-            Connect with fellow Christian students across all University of
-            Nairobi campuses through our coordinated events and fellowships.
-          </p>
-          <p class="events-date-notice" role="note">
-            The dates previously shown as upcoming were in March and April 2026.
-            Those dates have passed, so the listings are archived below; event
-            completion has not been independently verified.
-          </p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-12">
-            <div class="events-empty-state">
-              <h2 class="h4 mb-2">No upcoming dates confirmed</h2>
-              <p class="mb-0">JCC has no current upcoming event dates listed here. Please check back or contact your campus Christian Union for the latest schedule.</p>
-            </div>
-          </div>
-        </div>
-      </div>
+  <section class="events-media-note" aria-labelledby="media-heading">
+    <div class="container events-media-note__inner">
+      <div><p class="events-eyebrow">Photo &amp; video highlights</p><h2 id="media-heading">More stories will appear here when they’re ready to share.</h2></div>
+      <p>No verified event videos or additional media sets are published on this page at present.</p>
     </div>
-    <!-- Upcoming Events End -->
-
-    <!-- Past Events Start -->
-    <div class="container-fluid py-5 bg-light">
-      <div class="container">
-        <div
-          class="text-center mx-auto wow fadeIn"
-          data-wow-delay="0.1s"
-          style="max-width: 560px"
-        >
-          <p class="section-title bg-white text-center text-primary px-3">
-            Past Events
-          </p>
-          <h1 class="display-6 mb-2">Recent JCC Activities</h1>
-          <p class="text-muted mb-4">
-            Highlights from our recent coordinated events and fellowships across
-            University of Nairobi campuses.
-          </p>
-        </div>
-
-        <div class="row g-4">
-          <div class="col-12"><h2 class="h4 events-archive-heading">Previously listed events · dates passed</h2></div>
-          <!-- Event 1 -->
-          <div class="col-lg-6 col-md-6 wow fadeIn" data-wow-delay="0.1s">
-            <div class="donation-item d-flex h-100 p-4">
-              <div
-                class="donation-progress d-flex flex-column flex-shrink-0 text-center me-4"
-              >
-                <h6 class="mb-0">MAR</h6>
-                <span class="mb-2" style="font-size: 11px">2026</span>
-                <div class="progress d-flex align-items-end w-100 h-100 mb-2">
-                  <div
-                    class="progress-bar w-100 bg-secondary"
-                    role="progressbar"
-                    aria-valuenow="15"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <span class="fs-4">15</span>
-                  </div>
-                </div>
-                <h6 class="mb-0">Friday</h6>
-                <span style="font-size: 11px">6:30 PM</span>
-              </div>
-              <div class="donation-detail">
-                <div class="position-relative mb-4">
-                  <img
-                    class="img-fluid w-100"
-                    src="img/JCC.jpeg"
-                    alt="Carol Sunday"
-                  />
-                  <a
-                    href="#"
-                    class="btn btn-sm btn-secondary px-3 position-absolute top-0 end-0"
-                    >Upper Kabete Campus</a
-                  >
-                </div>
-                <a href="#" class="h3 d-inline-block">Carol Sunday</a>
-                <p>
-                  Join us for a special Carol Sunday service at Upper Kabete
-                  Campus, featuring festive music and a message of hope.
-                </p>
-                <a href="#" class="btn btn-primary w-100 py-3"
-                  ><i class="fa fa-arrow-right me-2"></i>Learn More</a
-                >
-              </div>
-            </div>
-          </div>
-          <!-- Event 2 -->
-          <div class="col-lg-6 col-md-6 wow fadeIn" data-wow-delay="0.2s">
-            <div class="donation-item d-flex h-100 p-4">
-              <div
-                class="donation-progress d-flex flex-column flex-shrink-0 text-center me-4"
-              >
-                <h6 class="mb-0">MAR</h6>
-                <span class="mb-2" style="font-size: 11px">2026</span>
-                <div class="progress d-flex align-items-end w-100 h-100 mb-2">
-                  <div
-                    class="progress-bar w-100 bg-secondary"
-                    role="progressbar"
-                    aria-valuenow="22"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <span class="fs-4">22</span>
-                  </div>
-                </div>
-                <h6 class="mb-0">Saturday</h6>
-                <span style="font-size: 11px">9:00 AM</span>
-              </div>
-              <div class="donation-detail">
-                <div class="position-relative mb-4">
-                  <img
-                    class="img-fluid w-100"
-                    src="img/campus service.webp"
-                    alt="Leadership Training Workshop"
-                  />
-                  <a
-                    href="#"
-                    class="btn btn-sm btn-secondary px-3 position-absolute top-0 end-0"
-                    >Chiromo Campus</a
-                  >
-                </div>
-                <a href="#" class="h3 d-inline-block"
-                  >Leadership Training Workshop</a
-                >
-                <p>
-                  Empowering student leaders with practical skills for effective
-                  campus ministry and discipleship.
-                </p>
-                <a href="#" class="btn btn-primary w-100 py-3"
-                  ><i class="fa fa-arrow-right me-2"></i>Learn More</a
-                >
-              </div>
-            </div>
-          </div>
-          <!-- Event 3 -->
-          <div class="col-lg-6 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-            <div class="donation-item d-flex h-100 p-4">
-              <div
-                class="donation-progress d-flex flex-column flex-shrink-0 text-center me-4"
-              >
-                <h6 class="mb-0">APR</h6>
-                <span class="mb-2" style="font-size: 11px">2026</span>
-                <div class="progress d-flex align-items-end w-100 h-100 mb-2">
-                  <div
-                    class="progress-bar w-100 bg-secondary"
-                    role="progressbar"
-                    aria-valuenow="5"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <span class="fs-4">5</span>
-                  </div>
-                </div>
-                <h6 class="mb-0">Sunday</h6>
-                <span style="font-size: 11px">10:00 AM</span>
-              </div>
-              <div class="donation-detail">
-                <div class="position-relative mb-4">
-                  <img
-                    class="img-fluid w-100"
-                    src="img/campus service 3.webp"
-                    alt="Easter Joint Service"
-                  />
-                  <a
-                    href="#"
-                    class="btn btn-sm btn-secondary px-3 position-absolute top-0 end-0"
-                    >All Campuses</a
-                  >
-                </div>
-                <a href="#" class="h3 d-inline-block">Easter Joint Service</a>
-                <p>
-                  Celebrate the resurrection of Christ with all University of
-                  Nairobi Christian Unions in unified worship.
-                </p>
-                <a href="#" class="btn btn-primary w-100 py-3"
-                  ><i class="fa fa-arrow-right me-2"></i>Learn More</a
-                >
-              </div>
-            </div>
-          </div>
-          <!-- Event 4 -->
-          <div class="col-lg-6 col-md-6 wow fadeIn" data-wow-delay="0.4s">
-            <div class="donation-item d-flex h-100 p-4">
-              <div
-                class="donation-progress d-flex flex-column flex-shrink-0 text-center me-4"
-              >
-                <h6 class="mb-0">APR</h6>
-                <span class="mb-2" style="font-size: 11px">2026</span>
-                <div class="progress d-flex align-items-end w-100 h-100 mb-2">
-                  <div
-                    class="progress-bar w-100 bg-secondary"
-                    role="progressbar"
-                    aria-valuenow="18"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  >
-                    <span class="fs-4">18</span>
-                  </div>
-                </div>
-                <h6 class="mb-0">Saturday</h6>
-                <span style="font-size: 11px">2:00 PM</span>
-              </div>
-              <div class="donation-detail">
-                <div class="position-relative mb-4">
-                  <img
-                    class="img-fluid w-100"
-                    src="img/campus service 2.webp"
-                    alt="Campus Outreach Day"
-                  />
-                  <a
-                    href="#"
-                    class="btn btn-sm btn-secondary px-3 position-absolute top-0 end-0"
-                    >Kenya Science</a
-                  >
-                </div>
-                <a href="#" class="h3 d-inline-block">Campus Outreach Day</a>
-                <p>
-                  Share the love of Christ with fellow students through
-                  coordinated outreach activities across campus.
-                </p>
-                <a href="#" class="btn btn-primary w-100 py-3"
-                  ><i class="fa fa-arrow-right me-2"></i>Learn More</a
-                >
-              </div>
-            </div>
-          </div>
-          <!-- Past Event 1 -->
-          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
-            <div class="team-item d-flex h-100 p-4">
-              <div class="team-detail pe-4">
-                <img
-                  class="img-fluid mb-4"
-                  src="img/jcc worship and prayer.jpg"
-                  alt="New Year Prayer Night"
-                />
-                <h3>New Year Prayer Night</h3>
-                <span>January 2026 - Main Campus</span>
-                <p class="mt-2">
-                  Over 500 students gathered for unified prayer and dedication
-                  for the new academic year.
-                </p>
-              </div>
-              <div
-                class="team-social bg-light d-flex flex-column justify-content-center flex-shrink-0 p-4"
-              >
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-facebook-f"></i
-                ></a>
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-x-twitter"></i
-                ></a>
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-instagram"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Past Event 2 -->
-          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
-            <div class="team-item d-flex h-100 p-4">
-              <div class="team-detail pe-4">
-                <img
-                  class="img-fluid mb-4"
-                  src="img/ruth.webp"
-                  alt="Welcome Week Fellowship"
-                />
-                <h3>Welcome Week Fellowship</h3>
-                <span>September 2025 - All Campuses</span>
-                <p class="mt-2">
-                  Welcoming new students to Christian Union communities across
-                  all 8 campuses.
-                </p>
-              </div>
-              <div
-                class="team-social bg-light d-flex flex-column justify-content-center flex-shrink-0 p-4"
-              >
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-facebook-f"></i
-                ></a>
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-x-twitter"></i
-                ></a>
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-instagram"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Past Event 3 -->
-          <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
-            <div class="team-item d-flex h-100 p-4">
-              <div class="team-detail pe-4">
-                <img
-                  class="img-fluid mb-4"
-                  src="img/jcc pc.webp"
-                  alt="Christmas Joint Service"
-                />
-                <h3>Christmas Joint Service</h3>
-                <span>December 2025 - Main Campus</span>
-                <p class="mt-2">
-                  Celebrating the birth of Christ with carols, worship, and
-                  fellowship across all campuses.
-                </p>
-              </div>
-              <div
-                class="team-social bg-light d-flex flex-column justify-content-center flex-shrink-0 p-4"
-              >
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-facebook-f"></i
-                ></a>
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-x-twitter"></i
-                ></a>
-                <a class="btn btn-square btn-primary my-2" href="#"
-                  ><i class="fab fa-instagram"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Past Events End -->
+  </section>
+</main>
 
     <!-- Newsletter Start -->
-    <div
-      class="container-fluid bg-primary py-5 mt-5 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-7 text-center wow fadeIn" data-wow-delay="0.5s">
-            <h1 class="display-6 mb-4">JCC Updates & Events</h1>
-            <div class="position-relative w-100 mb-2">
-              <input
-                class="form-control border-0 w-100 ps-4 pe-5"
-                type="text"
-                placeholder="Enter Your Email"
-                style="height: 60px"
-              />
-              <button
-                type="button"
-                class="btn btn-lg-square shadow-none position-absolute top-0 end-0 mt-2 me-2"
-              >
-                <i class="fa fa-paper-plane text-primary fs-4"></i>
-              </button>
-            </div>
-            <p class="mb-0">
-              Get updates on upcoming events, meetings, and campus CU
-              activities.
-            </p>
-          </div>
+    <section class="container-fluid events-newsletter-cta">
+      <div class="container events-newsletter-cta__inner">
+        <div>
+          <p class="events-eyebrow">Stay connected</p>
+          <h2>Keep up with JCC across campuses.</h2>
+          <p>Find fellowship updates and announcements on the newsletter page.</p>
         </div>
+        <a class="events-button events-button--gold" href="newsletter.html">Visit the newsletter page <span aria-hidden="true">→</span></a>
       </div>
-    </div>
+    </section>
     <!-- Newsletter End -->
 
     <!-- Footer Start -->
