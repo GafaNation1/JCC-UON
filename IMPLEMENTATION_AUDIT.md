@@ -43,3 +43,8 @@ The design can display image media without distortion, but this static-only chan
 - Re-ran the local Playwright checks at 320, 360, 375, 390, 430, 768, and 1365 px. Both Events and Feedback document widths matched the viewport at every tested size; all routes returned HTTP 200 with no page errors. Loaded media retained its expected proportions in the rendered checks.
 - Verified public navigation labels across all 18 root HTML pages that contain a navigation bar. Explore JCC child links navigated independently at 320 px and desktop width. Feedback forms retain required-field validation and disclose that submissions are not connected; the test observed no POST requests, Netlify form attributes, or success messages.
 - `git diff --check` passed. The redesign remains local and uncommitted; no push, production deployment, backend setup, or admin changes were made.
+
+
+### Production release (2026-12-03)
+
+The user then requested publication. Commit `4c32d5f` (`Redesign public events and feedback pages`) was pushed to `main` in `GafaNation1/JCC-UON`. The existing Netlify site at [uonjcc.netlify.app](https://uonjcc.netlify.app/) now serves both redesigned public routes: `/events` and `/feedback` returned HTTP 200 with the new page content, and `/css/events-page.css` returned HTTP 200 with the restored responsive media rules. This confirms the production pages are live. No custom-domain setup, backend integration, or admin-page changes were made.
