@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JCC Newsletter | University of Nairobi Christian Unions</title>
+  <meta name="description" content="Sign up for JCC UON updates, fellowship news, events and announcements across University of Nairobi campuses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Open+Sans&display=swap" rel="stylesheet" />
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/community-pages.css" rel="stylesheet" />
+</head>
+<body class="community-page">
+  <header>
+    <div class="container-fluid bg-secondary px-0"><div class="nav-bar"><nav class="navbar navbar-expand-lg bg-primary navbar-dark px-4 py-lg-0" aria-label="Main navigation">
+      <a class="navbar-brand fw-bold" href="index.html">JCC UON</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navbarCollapse"><div class="navbar-nav me-auto">
+        <a href="index.html" class="nav-item nav-link">Home</a><a href="about.html" class="nav-item nav-link">About JCC</a><a href="campuses.html" class="nav-item nav-link">Campuses</a>
+        <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Resources</a><div class="dropdown-menu bg-light m-0"><a href="events.html" class="dropdown-item">Events</a><a href="leadership.html" class="dropdown-item">Leadership</a><a href="resources.html" class="dropdown-item">Resources</a><a href="news.html" class="dropdown-item">News</a></div></div>
+        <a href="newsletter.html" class="nav-item nav-link active" aria-current="page">Newsletter</a><a href="feedback.html" class="nav-item nav-link">Feedback</a><a href="contact.html" class="nav-item nav-link">Contact</a>
+      </div></div>
+    </nav></div></div>
+  </header>
+  <main>
+    <section class="community-hero"><div class="container"><p class="community-kicker mb-2">One fellowship, many campuses</p><h1 class="display-4">Stay connected with JCC</h1><p class="mb-0">Get a thoughtful roundup of what’s happening across University of Nairobi Christian Unions—from fellowship stories to upcoming gatherings and opportunities to serve.</p></div></section>
+    <section class="community-main"><div class="container"><div class="row g-4 align-items-start">
+      <div class="col-lg-5"><div class="community-card h-100"><h2 class="h3">What to expect</h2><p>Our newsletter is a way to keep the wider JCC community informed, encouraged and connected.</p><ul><li>JCC and campus fellowship updates</li><li>Announcements for upcoming events, services and gatherings</li><li>Ways to participate, serve and grow together</li></ul><p class="community-note mb-0">We’ll only use your details for JCC communications you choose to receive. You can unsubscribe at any time using the link in a newsletter or by contacting <a href="mailto:info@jcc-uon.ac.ke">info@jcc-uon.ac.ke</a>.</p></div></div>
+      <div class="col-lg-7"><div class="community-card"><h2 class="h3">Join the newsletter</h2><p class="required-hint">Fields marked <span aria-hidden="true">*</span> are required.</p><form id="newsletter-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="newsletter" /><p hidden><label>Leave this field empty: <input name="bot-field" /></label></p>
+        <div class="mb-3"><label class="form-label" for="newsletter-name">Full name <span aria-hidden="true">*</span></label><input class="form-control" id="newsletter-name" name="full_name" autocomplete="name" required /></div>
+        <div class="mb-3"><label class="form-label" for="newsletter-email">Email address <span aria-hidden="true">*</span></label><input class="form-control" id="newsletter-email" type="email" name="email" autocomplete="email" required /></div>
+        <div class="form-check mb-3"><input class="form-check-input" id="newsletter-consent" name="communications_consent" type="checkbox" value="yes" required /><label class="form-check-label" for="newsletter-consent">I agree to receive JCC newsletters and email updates about fellowship news, events and announcements. I understand that I can unsubscribe at any time. <span aria-hidden="true">*</span></label></div>
+        <p class="required-hint">This form is not connected to a submission service yet. Your details will not be sent or stored from this page.</p>
+        <button class="btn btn-primary px-4 py-3" type="submit">Subscribe to updates</button>
+        <div id="newsletter-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+      </form></div></div>
+    </div></div></section>
+  </main>
+  <footer class="community-footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© Joint Coordinating Council · University of Nairobi Christian Unions</span><span><a href="index.html">Home</a> · <a href="feedback.html">Share feedback</a> · <a href="contact.html">Contact JCC</a></span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('newsletter-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const status = document.getElementById('newsletter-status');
+      status.className = 'form-status';
+      if (!form.reportValidity()) {
+        status.textContent = 'Please complete the required fields and explicitly agree to receive JCC communications.';
+        status.classList.add('error');
+        status.focus();
+        return;
+      }
+      status.textContent = 'This newsletter form is not connected yet. Nothing was sent or saved. Your entries are still here; please check back later or contact info@jcc-uon.ac.ke to ask about updates.';
+      status.classList.add('info');
+      status.focus();
+    });
+  </script>
+</body>
+</html>

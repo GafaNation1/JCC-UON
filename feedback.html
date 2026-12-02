@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feedback | JCC University of Nairobi Christian Unions</title>
+  <meta name="description" content="Share feedback about a JCC event or send a general suggestion for the University of Nairobi Christian Union community." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Open+Sans&display=swap" rel="stylesheet" />
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/community-pages.css" rel="stylesheet" />
+</head>
+<body class="community-page">
+  <header><div class="container-fluid bg-secondary px-0"><div class="nav-bar"><nav class="navbar navbar-expand-lg bg-primary navbar-dark px-4 py-lg-0" aria-label="Main navigation">
+    <a class="navbar-brand fw-bold" href="index.html">JCC UON</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarCollapse"><div class="navbar-nav me-auto"><a href="index.html" class="nav-item nav-link">Home</a><a href="about.html" class="nav-item nav-link">About JCC</a><a href="campuses.html" class="nav-item nav-link">Campuses</a><div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Resources</a><div class="dropdown-menu bg-light m-0"><a href="events.html" class="dropdown-item">Events</a><a href="leadership.html" class="dropdown-item">Leadership</a><a href="resources.html" class="dropdown-item">Resources</a><a href="news.html" class="dropdown-item">News</a></div></div><a href="newsletter.html" class="nav-item nav-link">Newsletter</a><a href="feedback.html" class="nav-item nav-link active" aria-current="page">Feedback</a><a href="contact.html" class="nav-item nav-link">Contact</a></div></div>
+  </nav></div></div></header>
+  <main>
+    <section class="community-hero"><div class="container"><p class="community-kicker mb-2">Your voice helps us grow</p><h1 class="display-4">Feedback &amp; suggestions</h1><p class="mb-0">Tell us about a JCC event you attended, or share an idea for strengthening fellowship across our campuses.</p></div></section>
+    <section class="community-main"><div class="container">
+      <p class="community-note mb-4">These forms are not connected to a submission service yet. Nothing entered here will be sent or saved. Submitting will keep your entries on this page and show a clear status message.</p>
+      <div class="row g-4">
+        <section class="col-lg-6" aria-labelledby="event-feedback-heading"><div class="community-card h-100"><h2 class="h3" id="event-feedback-heading">Event feedback</h2><p>Help us learn from a JCC or campus fellowship event you attended. All fields are required.</p>
+          <form class="feedback-form" name="event-feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="event-feedback" /><p hidden><label>Leave this field empty: <input name="bot-field" /></label></p>
+            <div class="mb-3"><label class="form-label" for="event-name">Your full name <span aria-hidden="true">*</span></label><input class="form-control" id="event-name" name="full_name" autocomplete="name" required /></div>
+            <div class="mb-3"><label class="form-label" for="event-email">Email address <span aria-hidden="true">*</span></label><input class="form-control" id="event-email" name="email" type="email" autocomplete="email" required /></div>
+            <div class="mb-3"><label class="form-label" for="event-campus">Campus <span aria-hidden="true">*</span></label><select class="form-select" id="event-campus" name="campus" required><option value="" selected disabled>Select your campus</option><option>Main Campus</option><option>Chiromo</option><option>Kenya Science</option><option>Kikuyu</option><option>Lower Kabete</option><option>Other / multiple campuses</option></select></div>
+            <div class="mb-3"><label class="form-label" for="event-title">Event name <span aria-hidden="true">*</span></label><input class="form-control" id="event-title" name="event_name" required /></div>
+            <fieldset class="mb-3"><legend class="form-label">How would you rate the event? <span aria-hidden="true">*</span></legend><div class="rating-options"><label class="rating-option"><input type="radio" name="rating" value="1" required /> 1 – Poor</label><label class="rating-option"><input type="radio" name="rating" value="2" /> 2</label><label class="rating-option"><input type="radio" name="rating" value="3" /> 3</label><label class="rating-option"><input type="radio" name="rating" value="4" /> 4</label><label class="rating-option"><input type="radio" name="rating" value="5" /> 5 – Excellent</label></div></fieldset>
+            <div class="mb-3"><label class="form-label" for="event-comment">Your comments <span aria-hidden="true">*</span></label><textarea class="form-control" id="event-comment" name="comments" required></textarea></div>
+            <button class="btn btn-primary px-4 py-3" type="submit">Review event feedback</button><div class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+          </form>
+        </div></section>
+        <section class="col-lg-6" aria-labelledby="general-feedback-heading"><div class="community-card h-100"><h2 class="h3" id="general-feedback-heading">General suggestions</h2><p>Have an idea, encouragement or concern that isn’t about a specific event? You can share it anonymously or leave contact details if you’d like a response.</p>
+          <form class="feedback-form" name="general-suggestions" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="general-suggestions" /><p hidden><label>Leave this field empty: <input name="bot-field" /></label></p>
+            <p class="required-hint">Name and email are optional. Your comment is required.</p>
+            <div class="mb-3"><label class="form-label" for="suggestion-name">Name <span class="required-hint">(optional)</span></label><input class="form-control" id="suggestion-name" name="name" autocomplete="name" /></div>
+            <div class="mb-3"><label class="form-label" for="suggestion-email">Email address <span class="required-hint">(optional)</span></label><input class="form-control" id="suggestion-email" name="email" type="email" autocomplete="email" /></div>
+            <div class="mb-3"><label class="form-label" for="suggestion-comment">Your suggestion or comment <span aria-hidden="true">*</span></label><textarea class="form-control" id="suggestion-comment" name="comments" required></textarea></div>
+            <button class="btn btn-primary px-4 py-3" type="submit">Review suggestion</button><div class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+          </form>
+        </div></section>
+      </div>
+    </div></section>
+  </main>
+  <footer class="community-footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© Joint Coordinating Council · University of Nairobi Christian Unions</span><span><a href="index.html">Home</a> · <a href="newsletter.html">Newsletter</a> · <a href="contact.html">Contact JCC</a></span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.querySelectorAll('.feedback-form').forEach(function (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const status = form.querySelector('.form-status');
+        status.className = 'form-status';
+        if (!form.reportValidity()) {
+          status.textContent = 'Please review the required fields and correct any invalid email address.';
+          status.classList.add('error');
+          status.focus();
+          return;
+        }
+        status.textContent = 'This form is not connected yet. Nothing was sent or saved. Your entries are still here; please check back later or contact info@jcc-uon.ac.ke.';
+        status.classList.add('info');
+        status.focus();
+      });
+    });
+  </script>
+</body>
+</html>

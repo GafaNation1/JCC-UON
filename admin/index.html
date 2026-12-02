@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="description" content="JCC administration workspace preview." />
+  <title>JCC Admin Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="../css/bootstrap.min.css" rel="stylesheet" />
+  <link href="../css/admin.css" rel="stylesheet" />
+</head>
+<body class="admin-body">
+  <div class="admin-preview-alert" role="status">
+    <span class="alert-icon" aria-hidden="true">!</span>
+    <span><strong>Preview only.</strong> Authentication and data services are not configured. This page is not protected; do not enter or publish real JCC information.</span>
+  </div>
+  <div class="admin-layout">
+    <aside class="admin-rail" aria-label="Workspace shortcuts">
+      <a href="../index.html" class="rail-brand" aria-label="JCC public website">JCC</a>
+      <a href="#dashboard" class="rail-link is-current" data-view="dashboard" aria-label="Dashboard" title="Dashboard"><span aria-hidden="true">⌂</span></a>
+      <a href="#events" class="rail-link" data-view="events" aria-label="Events" title="Events"><span aria-hidden="true">▣</span></a>
+      <a href="#announcements" class="rail-link" data-view="announcements" aria-label="Announcements" title="Announcements"><span aria-hidden="true">◉</span></a>
+      <a href="#feedback" class="rail-link" data-view="feedback" aria-label="Feedback" title="Feedback"><span aria-hidden="true">✳</span></a>
+      <a href="#emails" class="rail-link" data-view="emails" aria-label="Email management" title="Email management"><span aria-hidden="true">✉</span></a>
+      <a href="#settings" class="rail-link" data-view="settings" aria-label="Settings" title="Settings"><span aria-hidden="true">⚙</span></a>
+      <a href="../index.html" class="rail-bottom" aria-label="Return to public website" title="Public website">↗</a>
+    </aside>
+
+    <aside class="admin-sidebar" id="admin-sidebar">
+      <a class="sidebar-brand" href="#dashboard"><span class="brand-mark">J</span><span><strong>JCC UON</strong><small>Administration</small></span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="admin-nav" aria-label="Administration sections">
+        <a href="#dashboard" class="admin-nav-link is-current" data-view="dashboard"><span class="nav-glyph">⌂</span>Overview</a>
+        <a href="#events" class="admin-nav-link" data-view="events"><span class="nav-glyph">▣</span>Events <span class="nav-state">Preview</span></a>
+        <a href="#announcements" class="admin-nav-link" data-view="announcements"><span class="nav-glyph">◉</span>Announcements</a>
+        <a href="#feedback" class="admin-nav-link" data-view="feedback"><span class="nav-glyph">✳</span>Feedback</a>
+        <a href="#emails" class="admin-nav-link" data-view="emails"><span class="nav-glyph">✉</span>Email management</a>
+      </nav>
+      <div class="sidebar-label sidebar-label-bottom">PREFERENCES</div>
+      <nav class="admin-nav" aria-label="Preferences">
+        <a href="#settings" class="admin-nav-link" data-view="settings"><span class="nav-glyph">⚙</span>Settings</a>
+      </nav>
+      <div class="sidebar-footnote"><span class="status-dot"></span><span><strong>Preview workspace</strong><small>No live account connected</small></span></div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <button class="sidebar-toggle" type="button" aria-label="Toggle administration menu" aria-controls="admin-sidebar" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+        <div class="breadcrumb"><span>JCC UON</span><span aria-hidden="true">/</span><strong id="page-breadcrumb">Overview</strong></div>
+        <div class="topbar-actions"><span class="preview-chip"><span class="status-dot"></span>Preview</span><a href="../index.html" class="public-site-link">Public website <span aria-hidden="true">↗</span></a><span class="avatar" aria-hidden="true">J</span></div>
+      </header>
+
+      <div class="admin-workspace">
+        <div class="workspace-column">
+          <section class="view-panel" id="dashboard" data-title="Overview" aria-labelledby="dashboard-title">
+            <div class="page-heading">
+              <div><p class="eyebrow">JCC ADMINISTRATION</p><h1 id="dashboard-title">Workspace overview</h1><p class="heading-copy">A clear view of the tools for coordinating ministry across our campuses.</p></div>
+              <span class="today-chip"><span aria-hidden="true">◷</span> Workspace preview</span>
+            </div>
+
+            <div class="connection-banner"><span class="connection-icon" aria-hidden="true">i</span><div><strong>Live services are not connected</strong><p>Counts and records are intentionally blank. Connect an authorized JCC data service and authentication before using this workspace operationally.</p></div><a href="#settings" data-view="settings">Review status <span aria-hidden="true">→</span></a></div>
+
+            <div class="section-heading"><div><p class="eyebrow">AT A GLANCE</p><h2>Management areas</h2></div><span class="muted-label">No live data</span></div>
+            <div class="metric-grid">
+              <a class="metric-card" href="#emails" data-view="emails"><span class="metric-icon icon-blue" aria-hidden="true">✉</span><span class="metric-label">Newsletter subscribers</span><strong class="metric-value">—</strong><span class="metric-caption">Waiting for a data connection</span><span class="metric-arrow" aria-hidden="true">↗</span></a>
+              <a class="metric-card" href="#feedback" data-view="feedback"><span class="metric-icon icon-gold" aria-hidden="true">✳</span><span class="metric-label">Recent feedback</span><strong class="metric-value">—</strong><span class="metric-caption">No submissions loaded</span><span class="metric-arrow" aria-hidden="true">↗</span></a>
+              <a class="metric-card" href="#events" data-view="events"><span class="metric-icon icon-green" aria-hidden="true">▣</span><span class="metric-label">Upcoming events</span><strong class="metric-value">—</strong><span class="metric-caption">No verified dates connected</span><span class="metric-arrow" aria-hidden="true">↗</span></a>
+              <a class="metric-card" href="#announcements" data-view="announcements"><span class="metric-icon icon-lilac" aria-hidden="true">◉</span><span class="metric-label">Announcements</span><strong class="metric-value">—</strong><span class="metric-caption">No live records loaded</span><span class="metric-arrow" aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="section-heading quick-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>Pick up where you need to</h2></div></div>
+            <div class="quick-grid">
+              <a class="quick-card" href="#events" data-view="events"><span class="quick-icon icon-green" aria-hidden="true">▣</span><span class="quick-content"><strong>Events</strong><small>Prepare event listings and details</small></span><span class="quick-arrow" aria-hidden="true">→</span></a>
+              <a class="quick-card" href="#announcements" data-view="announcements"><span class="quick-icon icon-blue" aria-hidden="true">◉</span><span class="quick-content"><strong>Announcements</strong><small>Review publication workflow</small></span><span class="quick-arrow" aria-hidden="true">→</span></a>
+              <a class="quick-card" href="#feedback" data-view="feedback"><span class="quick-icon icon-gold" aria-hidden="true">✳</span><span class="quick-content"><strong>Feedback</strong><small>Separate event and general input</small></span><span class="quick-arrow" aria-hidden="true">→</span></a>
+              <a class="quick-card" href="#emails" data-view="emails"><span class="quick-icon icon-lilac" aria-hidden="true">✉</span><span class="quick-content"><strong>Email center</strong><small>Consent-aware subscriber tools</small></span><span class="quick-arrow" aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="dashboard-bottom-grid">
+              <section class="surface-card"><div class="surface-heading"><div><p class="eyebrow">EVENTS</p><h2>Upcoming schedule</h2></div><a href="#events" data-view="events">Open events <span aria-hidden="true">→</span></a></div><div class="empty-state"><span class="empty-icon" aria-hidden="true">▣</span><strong>No connected schedule</strong><p>Published event details will appear here after an authorized data source is configured.</p></div></section>
+              <section class="surface-card"><div class="surface-heading"><div><p class="eyebrow">INBOX</p><h2>Recent feedback</h2></div><a href="#feedback" data-view="feedback">Open feedback <span aria-hidden="true">→</span></a></div><div class="empty-state"><span class="empty-icon" aria-hidden="true">✳</span><strong>No submissions loaded</strong><p>Feedback is not being collected or stored from this preview.</p></div></section>
+            </div>
+          </section>
+
+          <section class="view-panel" id="events" data-title="Events" aria-labelledby="events-title" hidden>
+            <div class="page-heading"><div><p class="eyebrow">CONTENT MANAGEMENT</p><h1 id="events-title">Events</h1><p class="heading-copy">Manage the dates, venues, descriptions and imagery shown on the public events page.</p></div><button class="button-primary" type="button" disabled title="Requires an authorized backend">＋ New event</button></div>
+            <div class="connection-banner"><span class="connection-icon" aria-hidden="true">i</span><div><strong>Event management is preview-only</strong><p>Create, edit, publish and upload controls stay disabled until secure storage and administrator authorization are configured.</p></div></div>
+            <div class="toolbar-row"><div class="segmented-control" aria-label="Event status filter"><button class="segment is-selected" type="button" disabled>All events</button><button class="segment" type="button" disabled>Upcoming</button><button class="segment" type="button" disabled>Past</button></div><button class="button-secondary" type="button" disabled>Filter <span aria-hidden="true">⌄</span></button></div>
+            <div class="table-card"><div class="table-header"><span>EVENT</span><span>DATE &amp; VENUE</span><span>STATUS</span><span></span></div><div class="table-empty"><span class="empty-icon" aria-hidden="true">▣</span><strong>No event records connected</strong><p>This view contains no sample or invented event data.</p></div></div>
+          </section>
+
+          <section class="view-panel" id="announcements" data-title="Announcements" aria-labelledby="announcements-title" hidden>
+            <div class="page-heading"><div><p class="eyebrow">CONTENT MANAGEMENT</p><h1 id="announcements-title">Announcements</h1><p class="heading-copy">Prepare JCC updates for publication across the public website.</p></div><button class="button-primary" type="button" disabled title="Requires an authorized backend">＋ New announcement</button></div>
+            <div class="connection-banner"><span class="connection-icon" aria-hidden="true">i</span><div><strong>Publishing is not enabled</strong><p>Announcement drafts and publication status require a connected, authorized content store. No changes can be published from this preview.</p></div></div>
+            <div class="toolbar-row"><div class="segmented-control" aria-label="Announcement status filter"><button class="segment is-selected" type="button" disabled>All</button><button class="segment" type="button" disabled>Published</button><button class="segment" type="button" disabled>Drafts</button></div><button class="button-secondary" type="button" disabled>Filter <span aria-hidden="true">⌄</span></button></div>
+            <div class="table-card"><div class="table-header"><span>ANNOUNCEMENT</span><span>PUBLICATION</span><span>STATUS</span><span></span></div><div class="table-empty"><span class="empty-icon" aria-hidden="true">◉</span><strong>No announcement records connected</strong><p>Published content will be listed here once a secure data service is configured.</p></div></div>
+          </section>
+
+          <section class="view-panel" id="feedback" data-title="Feedback" aria-labelledby="feedback-title" hidden>
+            <div class="page-heading"><div><p class="eyebrow">COMMUNITY VOICE</p><h1 id="feedback-title">Feedback</h1><p class="heading-copy">Event feedback remains identifiable; general suggestions can be anonymous.</p></div><button class="button-secondary" type="button" disabled title="Requires connected records">Export records <span aria-hidden="true">↓</span></button></div>
+            <div class="connection-banner"><span class="connection-icon" aria-hidden="true">i</span><div><strong>No feedback is being collected</strong><p>The public feedback forms currently explain that submission is not connected. No submissions or personal details are shown here.</p></div></div>
+            <div class="segmented-control feedback-tabs" aria-label="Feedback category"><button class="segment is-selected" type="button" disabled>Event feedback</button><button class="segment" type="button" disabled>General suggestions</button></div>
+            <div class="table-card"><div class="table-header"><span>SUBMISSION</span><span>CAMPUS / EVENT</span><span>REVIEW</span><span></span></div><div class="table-empty"><span class="empty-icon" aria-hidden="true">✳</span><strong>No submissions connected</strong><p>Anonymous suggestions will not display a name or email address.</p></div></div>
+          </section>
+
+          <section class="view-panel" id="emails" data-title="Email management" aria-labelledby="emails-title" hidden>
+            <div class="page-heading"><div><p class="eyebrow">COMMUNICATIONS</p><h1 id="emails-title">Email management</h1><p class="heading-copy">Prepare consent-aware newsletters and review subscriber status.</p></div><button class="button-primary" type="button" disabled title="Requires a connected email provider">＋ New campaign</button></div>
+            <div class="connection-banner"><span class="connection-icon" aria-hidden="true">i</span><div><strong>Email provider not configured</strong><p>No subscriber list, sender identity or delivery integration is connected. This preview cannot send email.</p></div></div>
+            <div class="email-overview-grid"><div class="email-overview-card"><span class="mini-icon icon-blue" aria-hidden="true">✉</span><span>Active subscribers</span><strong>—</strong><small>No list connected</small></div><div class="email-overview-card"><span class="mini-icon icon-gold" aria-hidden="true">◌</span><span>Unsubscribed</span><strong>—</strong><small>No list connected</small></div><div class="email-overview-card"><span class="mini-icon icon-lilac" aria-hidden="true">▤</span><span>Campaigns</span><strong>—</strong><small>No delivery history</small></div></div>
+            <section class="surface-card campaign-card"><div class="surface-heading"><div><p class="eyebrow">NEWSLETTER WORKFLOW</p><h2>Campaigns</h2></div><span class="status-pill status-neutral">Not connected</span></div><div class="empty-state"><span class="empty-icon" aria-hidden="true">✉</span><strong>No campaigns available</strong><p>Only subscribers with recorded, current consent may receive newsletters. Sending controls remain unavailable.</p></div><div class="campaign-actions"><button class="button-secondary" type="button" disabled>Preview campaign</button><button class="button-primary" type="button" disabled>Send newsletter</button></div></section>
+          </section>
+
+          <section class="view-panel" id="settings" data-title="Settings" aria-labelledby="settings-title" hidden>
+            <div class="page-heading"><div><p class="eyebrow">WORKSPACE PREFERENCES</p><h1 id="settings-title">Settings</h1><p class="heading-copy">Review the services and safeguards needed before this workspace can go live.</p></div></div>
+            <div class="connection-banner"><span class="connection-icon" aria-hidden="true">i</span><div><strong>Setup is incomplete</strong><p>This is a static preview. It has no user accounts, permissions, integrations or editable system settings.</p></div></div>
+            <div class="settings-list">
+              <article class="setting-row"><span class="setting-icon icon-blue" aria-hidden="true">♙</span><div><strong>Administrator access</strong><p>No login or role enforcement is configured. Do not use this page for real administration.</p></div><span class="status-pill status-warning">Not secured</span></article>
+              <article class="setting-row"><span class="setting-icon icon-green" aria-hidden="true">▤</span><div><strong>Data service</strong><p>No database or persistent record storage is connected.</p></div><span class="status-pill status-neutral">Not connected</span></article>
+              <article class="setting-row"><span class="setting-icon icon-gold" aria-hidden="true">✉</span><div><strong>Email delivery</strong><p>No newsletter provider or verified sender is configured.</p></div><span class="status-pill status-neutral">Not connected</span></article>
+              <article class="setting-row"><span class="setting-icon icon-lilac" aria-hidden="true">◎</span><div><strong>Public domain</strong><p>The planned jcc.co.ke admin route has not been verified against Netlify domain settings.</p></div><span class="status-pill status-neutral">Unverified</span></article>
+            </div>
+          </section>
+
+          <footer class="admin-footer"><span>JCC UON · Administration preview</span><span>Not connected to production</span></footer>
+        </div>
+
+        <aside class="insight-panel" aria-label="Workspace status">
+          <div class="profile-block"><span class="bell-icon" aria-hidden="true">♧</span><div class="profile-copy"><span>JCC workspace</span><strong>Preview mode</strong></div><span class="avatar avatar-small" aria-hidden="true">J</span></div>
+          <section class="status-summary"><p class="eyebrow">CONNECTION STATUS</p><div class="status-wheel" aria-hidden="true"><div class="status-wheel-inner"><span>0</span><small>services<br />connected</small></div></div><p class="summary-copy">No live systems are connected to this workspace.</p>
+            <div class="status-list"><div class="status-item"><span class="status-bullet bullet-blue"></span><span>Data service</span><strong>Pending</strong></div><div class="status-item"><span class="status-bullet bullet-gold"></span><span>Authentication</span><strong>Pending</strong></div><div class="status-item"><span class="status-bullet bullet-green"></span><span>Email delivery</span><strong>Pending</strong></div><div class="status-item"><span class="status-bullet bullet-lilac"></span><span>Domain route</span><strong>Pending</strong></div></div>
+          </section>
+          <section class="setup-card"><div class="setup-illustration" aria-hidden="true"><span class="setup-sun"></span><span class="setup-window"><i></i><i></i><i></i></span><span class="setup-shield">!</span></div><p class="eyebrow">BEFORE GOING LIVE</p><h2>Secure the workspace</h2><p>Set up real authentication, data access policies and email delivery before entering operational data.</p><a href="#settings" data-view="settings">View setup checklist <span aria-hidden="true">→</span></a></section>
+          <div class="support-note"><span aria-hidden="true">i</span><p>Need the public website? <a href="../index.html">Return to JCC UON</a>.</p></div>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script src="../js/admin/admin.js" defer></script>
+</body>
+</html>
