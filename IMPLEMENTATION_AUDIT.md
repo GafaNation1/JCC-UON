@@ -42,7 +42,7 @@ The design can display image media without distortion, but this static-only chan
 - Repaired the Events page stylesheet after the first post-change responsive run revealed that the file had been overwritten, causing image intrinsic widths to overflow. The full Events stylesheet is restored; event images now size within their grid cards and use `object-fit: contain` without forced cropping.
 - Re-ran the local Playwright checks at 320, 360, 375, 390, 430, 768, and 1365 px. Both Events and Feedback document widths matched the viewport at every tested size; all routes returned HTTP 200 with no page errors. Loaded media retained its expected proportions in the rendered checks.
 - Verified public navigation labels across all 18 root HTML pages that contain a navigation bar. Explore JCC child links navigated independently at 320 px and desktop width. Feedback forms retain required-field validation and disclose that submissions are not connected; the test observed no POST requests, Netlify form attributes, or success messages.
-- `git diff --check` passed. The redesign remains local and uncommitted; no push, production deployment, backend setup, or admin changes were made.
+- `git diff --check` passed. At this local QA checkpoint, the redesign was uncommitted and had not yet been pushed or deployed; backend setup and admin changes remained excluded.
 
 
 ### Production release (2026-12-03)
